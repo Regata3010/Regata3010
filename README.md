@@ -20,7 +20,7 @@ I build AI systems that solve real problems and run in production — inference 
 
 ---
 
-### 🧠 RecallOS — Production Agent Memory System
+### 🧠 Mnemosyne — Production Agent Memory System
 > Agents should remember less, but remember better
 
 - Importance scorer filtering **69.6% of observations at ingestion** using VADER sentiment, spaCy NER, and actionability heuristics
@@ -41,6 +41,7 @@ I build AI systems that solve real problems and run in production — inference 
 - **Sub-135ms p99 inference latency** on DigitalOcean Kubernetes under Locust load test
 - Identified and fixed two critical production bugs before deployment — categorical frequency data leakage and PSI boundary condition error
 - Full Datadog observability pipeline with real-time PSI scores, AUC, and latency dashboard
+- 🔗 [github.com/Regata3010/FraudDetection](https://github.com/Regata3010/Fraud-Detection)
 
 ---
 
